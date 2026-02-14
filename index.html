@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Feliz San Valentín</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <h1>💖 Feliz San Valentín 💖</h1>
+
+        <button class="heart-btn" onclick="mostrarCarta()">
+            ❤️
+        </button>
+
+        <div class="carta" id="carta">
+            <img src="carta.jpg" alt="Carta de San Valentín">
+        </div>
+    </div>
+
+<script>
+function mostrarCarta() {
+    document.getElementById("carta").style.display = "block";
+}
+</script>
+
+</body>
+</html>
